@@ -4,7 +4,4 @@ Simulação de Copa do Mundo feita com HTML, CSS e JavaScript. O usuário faz ca
 # Integrantes
 Lucas Duarte Pires
 
-Guilherme Bicalho
-Caique Costa
-Gustavo Mendes
-Evaldo Gabriel
+Guilherme Bicalho | Caique Costa | Gustavo Mendes | Evaldo Gabriel
