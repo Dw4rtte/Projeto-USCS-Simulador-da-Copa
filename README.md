@@ -89,7 +89,7 @@ As duas seleções finalistas disputam o título. Ao término da simulação, o 
 
 ## 📂 Documentação
 
-[📄 Documentação técnica do Simulador da Copa do Mundo (PDF)](./Simulador_da_Copa_Documentacao_Revisada.pdf)
+[📄 Documentação técnica do Simulador da Copa do Mundo (PDF)](./Simulador%20da%20Copa%20do%20Mundo.pdf)
 
 ## 📚 Conhecimentos Aplicados
 
